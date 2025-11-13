@@ -1,0 +1,23 @@
+SIMPLE SETUP (No Tomcat Required)
+==================================
+
+1. INSTALL:
+   - Java JDK 8+
+   - MySQL Server
+   - MySQL JDBC Driver (mysql-connector-java.jar)
+
+2. SETUP DATABASE:
+   - Start MySQL
+   - Run: mysql -u root -p < database_setup.sql
+
+3. RUN APPLICATIONS:
+   - Place mysql-connector-java.jar in this folder
+   - Run: run.bat
+   - Choose application (1-3)
+
+APPLICATIONS:
+1. LoginApp - Console login with hardcoded credentials (admin/password)
+2. EmployeeApp - Database employee management with search
+3. AttendanceApp - Student attendance recording to database
+
+NO WEB SERVER REQUIRED - All run as console applications!
